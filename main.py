@@ -1,12 +1,12 @@
 import cv2
 
 classNames = []
-classFile = "/home/mongolbarota/Desktop/anchor-eye/raspberry\ pi\ all\ files/coco.names"
+classFile = "/home/mongolbarota/anch/coco.names"
 with open(classFile, "rt") as f:
     classNames = f.read().rstrip("\n").split("\n")
 
-configPath = "/home/mongolbarota/Desktop/anchor-eye/raspberry\ pi\ all\ files/ssd_mobilenet_v3_large_coco_2020_01_14.pbtxt"
-weightsPath = "/home/mongolbarota/Desktop/anchor-eye/raspberry\ pi\ all\ files/frozen_inference_graph.pb"
+configPath = "/home/mongolbarota/anch/ssd_mobilenet_v3_large_coco_2020_01_14.pbtxt"
+weightsPath = "/home/mongolbarota/anch/frozen_inference_graph.pb"
 
 net = cv2.dnn_DetectionModel(weightsPath, configPath)
 net.setInputSize(320, 320)
@@ -55,8 +55,8 @@ if __name__ == "__main__":
     cap = cv2.VideoCapture(0)
     cap.set(3, 640)
     cap.set(4, 480)
-    output_dir = "/home/mongolbarota/Desktop/anchor-eye/raspberry\ pi\ all\ files/object_images"
-    text_filename = "/home/mongolbarota/Desktop/anchor-eye/raspberry\ pi\ all\ files/object_dimensions.txt"
+    output_dir = "/home/mongolbarota/anch/object_images"
+    text_filename = "/home/mongolbarota/anch/object_dimensions.txt"
     saveToTextFile(text_filename, 0.0, 0.0, 0.0)
     total_length = 0
     total_width = 0

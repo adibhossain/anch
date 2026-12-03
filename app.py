@@ -8,16 +8,16 @@ import pickle
 from sklearn.preprocessing import MinMaxScaler
 
 # Load the pre-trained model and scaler from the .pkl files
-with open('/home/mongolbarota/Desktop/anchor-eye/raspberry\ pi\ all\ files/trained_model_TRYING.pkl', 'rb') as file:
+with open('/home/mongolbarota/anch/trained_model_TRYING.pkl', 'rb') as file:
     do_model = pickle.load(file)
 
-with open('/home/mongolbarota/Desktop/anchor-eye/raspberry\ pi\ all\ files/normalized_model_TRYING.pkl', 'rb') as file:
+with open('/home/mongolbarota/anch/normalized_model_TRYING.pkl', 'rb') as file:
     do_scaler = pickle.load(file)
 
-with open('/home/mongolbarota/Desktop/anchor-eye/raspberry\ pi\ all\ files/NITRATE_trained_model_TRYING.pkl', 'rb') as file:
+with open('/home/mongolbarota/anch/NITRATE_trained_model_TRYING.pkl', 'rb') as file:
     nit_model = pickle.load(file)
 
-with open('/home/mongolbarota/Desktop/anchor-eye/raspberry\ pi\ all\ files/nitrate_normalized_model_TRYING.pkl', 'rb') as file:
+with open('/home/mongolbarota/anch/nitrate_normalized_model_TRYING.pkl', 'rb') as file:
     nit_scaler = pickle.load(file)
 
 # Define a function to preprocess and make predictions using the loaded model
@@ -122,7 +122,7 @@ def get_length():
     a = '-1.0'
     b = '-1.0'
     c = '-1.0'
-    filename = "/home/mongolbarota/Desktop/anchor-eye/raspberry\ pi\ all\ files/object_dimensions.txt"
+    filename = "/home/mongolbarota/anch/object_dimensions.txt"
     try:
         variable1 = '-1.0'
         variable2 = '-1.0'
